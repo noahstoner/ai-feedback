@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="public/readme.jpg" alt="FeedbackFlow container" width="8000" />
-  <h1>FeedbackFlow</h1>
+  <img src="public/readme.jpg" alt="AI Feedback container" width="8000" />
+  <h1>AI Feedback</h1>
   <p><strong>Open-source feedback management platform with AI-powered insights</strong></p>
   
   <p>
@@ -11,14 +11,14 @@
   </p>
 
   <p>
-    <a href="https://github.com/infinitemoneyai/feedbackflow/blob/main/LICENSE">
+    <a href="https://github.com/noahstoner/ai-feedback-bugs/blob/main/LICENSE">
       <img src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" alt="License" />
     </a>
-    <a href="https://github.com/infinitemoneyai/feedbackflow/stargazers">
-      <img src="https://img.shields.io/github/stars/infinitemoneyai/feedbackflow" alt="GitHub stars" />
+    <a href="https://github.com/noahstoner/ai-feedback-bugs/stargazers">
+      <img src="https://img.shields.io/github/stars/noahstoner/ai-feedback-bugs" alt="GitHub stars" />
     </a>
-    <a href="https://github.com/infinitemoneyai/feedbackflow/issues">
-      <img src="https://img.shields.io/github/issues/infinitemoneyai/feedbackflow" alt="GitHub issues" />
+    <a href="https://github.com/noahstoner/ai-feedback-bugs/issues">
+      <img src="https://img.shields.io/github/issues/noahstoner/ai-feedback-bugs" alt="GitHub issues" />
     </a>
   </p>
 
@@ -36,9 +36,9 @@
 
 ## Overview
 
-FeedbackFlow is a modern, open-source feedback management platform that helps teams collect, organize, and act on user feedback. Built with Next.js 15, Convex, and AI integrations, it offers a complete solution for managing feedback from capture to resolution.
+AI Feedback is a modern, open-source feedback management platform that helps teams collect, organize, and act on user feedback. Built with Next.js 15, Convex, and AI integrations, it offers a complete solution for managing feedback from capture to resolution.
 
-### Why FeedbackFlow?
+### Why AI Feedback?
 
 - 🎯 **Embeddable Widget**: Capture screenshots and screen recordings directly from your app
 - 🤖 **AI-Powered**: Auto-categorize feedback, generate solution suggestions, and draft tickets
@@ -114,8 +114,8 @@ FeedbackFlow is a modern, open-source feedback management platform that helps te
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/infinitemoneyai/feedbackflow.git
-cd feedbackflow
+git clone https://github.com/noahstoner/ai-feedback-bugs.git
+cd ai-feedback-bugs
 ```
 
 2. **Install dependencies**
@@ -298,18 +298,14 @@ Run `npm run lint` to check code style.
 
 ## Community & Support
 
-- 🐛 [Report a bug](https://github.com/infinitemoneyai/feedbackflow/issues/new?labels=bug)
-- 💡 [Request a feature](https://github.com/infinitemoneyai/feedbackflow/issues/new?labels=enhancement)
+- 🐛 [Report a bug](https://github.com/noahstoner/ai-feedback-bugs/issues/new?labels=bug)
+- 💡 [Request a feature](https://github.com/noahstoner/ai-feedback-bugs/issues/new?labels=enhancement)
 - 💬 [Join our Discord](https://discord.gg/2sTEE3wceB)
 - 📧 [Email us](mailto:hello@yourdomain.com)
 
 ## Security
 
 See [SECURITY.md](SECURITY.md) for our security policy and how to report vulnerabilities.
-
-## License
-
-FeedbackFlow is open-source software licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
 
 ## Acknowledgments
 
@@ -324,10 +320,9 @@ Built with amazing open-source tools:
 ---
 
 <div align="center">
-  <p>Made with ❤️ by the FeedbackFlow team</p>
+  <p>Made with ❤️ by the Noah Stoner</p>
   <p>
-    <a href="https://github.com/infinitemoneyai/feedbackflow">GitHub</a> ·
-    <a href="https://feedbackflow.cc">Website</a> ·
-    <a href="https://twitter.com/infinitemoneyai">Twitter</a>
+    <a href="https://github.com/noahstoner/ai-feedback-bugs">GitHub</a> ·
+    <a href="https://finalgoal.info">Website</a> ·
   </p>
 </div>

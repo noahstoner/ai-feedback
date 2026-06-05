@@ -11,14 +11,14 @@
   </p>
 
   <p>
-    <a href="https://github.com/noahstoner/ai-feedback-bugs/blob/main/LICENSE">
+    <a href="https://github.com/noahstoner/ai-feedback/blob/main/LICENSE">
       <img src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" alt="License" />
     </a>
-    <a href="https://github.com/noahstoner/ai-feedback-bugs/stargazers">
-      <img src="https://img.shields.io/github/stars/noahstoner/ai-feedback-bugs" alt="GitHub stars" />
+    <a href="https://github.com/noahstoner/ai-feedback/stargazers">
+      <img src="https://img.shields.io/github/stars/noahstoner/ai-feedback" alt="GitHub stars" />
     </a>
-    <a href="https://github.com/noahstoner/ai-feedback-bugs/issues">
-      <img src="https://img.shields.io/github/issues/noahstoner/ai-feedback-bugs" alt="GitHub issues" />
+    <a href="https://github.com/noahstoner/ai-feedback/issues">
+      <img src="https://img.shields.io/github/issues/noahstoner/ai-feedback" alt="GitHub issues" />
     </a>
   </p>
 
@@ -114,8 +114,8 @@ AI Feedback is a modern, open-source feedback management platform that helps tea
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/noahstoner/ai-feedback-bugs.git
-cd ai-feedback-bugs
+git clone https://github.com/noahstoner/ai-feedback.git
+cd ai-feedback
 ```
 
 2. **Install dependencies**
@@ -298,8 +298,8 @@ Run `npm run lint` to check code style.
 
 ## Community & Support
 
-- 🐛 [Report a bug](https://github.com/noahstoner/ai-feedback-bugs/issues/new?labels=bug)
-- 💡 [Request a feature](https://github.com/noahstoner/ai-feedback-bugs/issues/new?labels=enhancement)
+- 🐛 [Report a bug](https://github.com/noahstoner/ai-feedback/issues/new?labels=bug)
+- 💡 [Request a feature](https://github.com/noahstoner/ai-feedback/issues/new?labels=enhancement)
 - 💬 [Join our Discord](https://discord.gg/2sTEE3wceB)
 - 📧 [Email us](mailto:hello@yourdomain.com)
 
@@ -322,7 +322,7 @@ Built with amazing open-source tools:
 <div align="center">
   <p>Made with ❤️ by the Noah Stoner</p>
   <p>
-    <a href="https://github.com/noahstoner/ai-feedback-bugs">GitHub</a> ·
+    <a href="https://github.com/noahstoner/ai-feedback">GitHub</a> ·
     <a href="https://finalgoal.info">Website</a> ·
   </p>
 </div>
